@@ -39,6 +39,10 @@ A work or school PC can have a policy that blocks programs without a signature. 
 
 Your data stays on your PC, in `%LOCALAPPDATA%\com.repovault.desktop`. The key that protects your stored credentials is in Windows Credential Manager. Uninstalling keeps both, unless you tick the box in the uninstaller that deletes them.
 
+## Privacy
+
+RepoVault sends nothing to its author. [PRIVACY.md](PRIVACY.md) says what it keeps, what leaves your machine, and when. The app's About page shows the same note.
+
 ## Licence
 
 RepoVault is MIT-licensed: see [LICENSE](LICENSE). The app's About page shows the licences of the software in it.
